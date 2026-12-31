@@ -9,7 +9,7 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
-      - uses: nashs789/gitscene@main
+      - uses: nashs789/commitreef@main
       - name: Publish to output branch
         working-directory: dist
         env:
