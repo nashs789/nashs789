@@ -12,3 +12,4 @@ jobs:
       - uses: nashs789/commitreef@v1
         with:
           branch: output
+          panels: languages, history, streak, numbers
