@@ -13,3 +13,4 @@ jobs:
         with:
           branch: output
           panels: languages, history, streak, numbers
+          stats: true
